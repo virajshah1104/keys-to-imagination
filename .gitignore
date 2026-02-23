@@ -5,6 +5,10 @@ __pycache__/
 # Secrets
 .env
 
+# Frontend
+node_modules/
+.next/
+
 # Images
 *.png
 *.jpg

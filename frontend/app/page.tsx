@@ -5,7 +5,7 @@ import { useDropzone } from "react-dropzone";
 import Editor from "@monaco-editor/react";
 import { Loader2, Upload, AlertCircle } from "lucide-react";
 
-const API_URL = "http://localhost:8000/api/generate";
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
 export default function Home() {
   const [file, setFile] = useState<File | null>(null);
@@ -44,7 +44,7 @@ export default function Home() {
       const formData = new FormData();
       formData.append("file", file);
 
-      const response = await fetch(API_URL, {
+      const response = await fetch(`${API_URL}/api/generate`, {
         method: "POST",
         body: formData,
       });
