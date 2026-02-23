@@ -190,6 +190,11 @@ export default function Home() {
           </div>
         </div>
       </main>
+      
+      <footer className="mt-auto border-t border-slate-800/50 py-4 text-center text-xs text-slate-500">
+        Architected with ⚡ by <a href="https://github.com/virajshah1104" target="_blank" rel="noopener noreferrer" className="font-medium hover:text-blue-400 transition-colors">Viraj P. Shah</a>
+      </footer>
     </div>
   );
 }
+
