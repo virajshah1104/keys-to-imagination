@@ -15,8 +15,11 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Vercel + localhost
-    allow_credentials=False,  # Required when using allow_origins=["*"]
+    allow_origins=[
+        "http://localhost:3000",
+        "https://keys-to-imagination.vercel.app" # Your exact Vercel URL
+    ],
+    allow_credentials=True, # Change this back to True
     allow_methods=["*"],
     allow_headers=["*"],
 )
